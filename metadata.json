@@ -1,0 +1,6 @@
+{
+  "name": "AI Codebase Cartographer",
+  "description": "An intelligent software architecture visualization and understanding platform with interactive dependency graphs, data-flow mapping, code quality insights, and RAG assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
